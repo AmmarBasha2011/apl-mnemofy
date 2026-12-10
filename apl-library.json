@@ -3,7 +3,7 @@
  "package": "mnemofy",
  "version": "1.0.0",
  "title": "مكتبة mnemofy للغة APL",
- "description": "مكتبة mnemofy للغة APL. كلمات عربية للغة APL تلف حزمة mnemofy.",
+ "description": "تحويل الاجتماعات إلى ملاحظات مكتوبة بأسماء عربية: استخراج الصوت ونسخ الكلام.",
  "entry": "mnemofy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
